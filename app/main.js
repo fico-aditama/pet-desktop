@@ -77,7 +77,7 @@ const cleanPets = (pets) => {
 };
 settings.pets = cleanPets(settings.pets);
 
-const send = (name, v) => win && !win.isDestroyed() && win.webContents.send(name, v),
+const send = (name, v) => win && win.webContents.send(name, v),
   sendPanel = () => panel && !panel.isDestroyed() && panel.webContents.send('settings', info()),
   state = () => send('state', { hidden, music: music && settings.dance, away: away && settings.sleep, quiet: isQuiet() });
 const save = () => {
@@ -107,6 +107,7 @@ const autostart = (on) => {
   return fs.existsSync(AUTOSTART);
 };
 const hide = (v) => {
+  if (!win) return;
   hidden = v;
   state();
   v ? win.hide() : win.showInactive();
@@ -155,6 +156,7 @@ const menu = (id) =>
   ]);
 
 const place = () => {
+  if (!win) return;
   const a = screen.getPrimaryDisplay().workArea;
   win.setBounds(a);
   send('area', a);
@@ -274,6 +276,7 @@ app.whenReady().then(() => {
   lock(win);
   // On Linux the window only exists where something is drawn: everywhere else clicks go to whatever is below.
   ipcMain.on('shape', (_, hit, draw) => {
+    if (!win) return;
     rects = hit;
     if (LINUX) win.setShape(hit.length + draw.length ? [...hit, ...draw] : nothing);
   });
@@ -323,9 +326,13 @@ app.whenReady().then(() => {
     win.showInactive();
     if (LINUX) scan();
     watch();
-    setInterval(pointer, 33);
-    setInterval(tick, 1000);
+    const timers = [setInterval(pointer, 33), setInterval(tick, 1000)];
+    win.on('closed', () => timers.forEach(clearInterval));
     if (first) save(), openPanel();
+  });
+  win.on('closed', () => {
+    win = null;
+    app.quit(); // without the pets there is nothing left to do, also when the settings window is still open
   });
   win.loadURL('app://pet/index.html');
   for (const e of ['display-metrics-changed', 'display-added', 'display-removed']) screen.on(e, place);
