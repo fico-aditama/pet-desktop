@@ -1,0 +1,44 @@
+Pet Desktop, by Fiko Aditama
+https://github.com/fico-aditama/pet-desktop
+
+The code is under the MIT licence (see LICENSE). The artwork keeps the licences of its authors:
+
+3D models, all licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/):
+
+T. rex: "Tyrannosaurus rex – Animated" by Animal Animator. Simplified.
+  https://sketchfab.com/3d-models/tyrannosaurus-rex-animated-3f39bdd3b5ee4e9494700c6addf51c23
+Raptor: "PBR Velociraptor (Animated)" by Ferocious Industries. Simplified and recolored.
+  https://sketchfab.com/3d-models/pbr-velociraptor-animated-8f1744af7b0847a2aabe3df90be802f0
+Triceratops: "Triceratops dinosaur" by wojciechmiedziocha. Simplified, recolored, rigged and animated by Fiko Aditama.
+  https://sketchfab.com/3d-models/triceratops-dinosaur-87527079bad44917ab1b98a456b46c7e
+Stegosaurus: "PBR Stegasaurus (Animated)" by Ferocious Industries. Simplified and recolored.
+  https://sketchfab.com/3d-models/pbr-stegasaurus-animated-ec254ea1554941fe8a131f62db0faf3d
+Gallimimus: "Blender | Gallimimus" by Skinny. Simplified and recolored.
+  https://sketchfab.com/3d-models/blender-gallimimus-4993970ad48f41af813e65f202acaf41
+Pachycephalosaurus: "PBR Pachycephalasaurus (Animated)" by Ferocious Industries. Simplified and recolored.
+  https://sketchfab.com/3d-models/pbr-pachycephalasaurus-animated-6eea5cee4afa4730bf75c6329a43e56d
+Dilophosaurus: "Dilophosaurus" by Marcel Schanz. Simplified, recolored, rigged and animated by Fiko Aditama.
+  https://sketchfab.com/3d-models/dilophosaurus-d09b3aa874db4e1cbf29a14797ca351f
+Carnotaurus: "Rigid Carnotaurus-Sastrei" by Wormhole. Simplified, recolored, rigged and animated by Fiko Aditama.
+  https://sketchfab.com/3d-models/rigid-carnotaurus-sastrei-232b60653c1740fa8570b6c90b377871
+Styracosaurus: "Styracosaurus 1" by Modbuff. Simplified.
+  https://sketchfab.com/3d-models/styracosaurus-1-c1b02d187be747a09156cae47728aad6
+Spinosaurus: "Spinosaurus_animation" by seirogan. Simplified and recolored.
+  https://sketchfab.com/3d-models/spinosaurus-animation-c11709dbf9e3472f9533343f1f342564
+Edmontosaurus: "Edmontosaurus" by Modbuff. Simplified.
+  https://sketchfab.com/3d-models/edmontosaurus-b278ec123e054751a7937f8937949e80
+Therizinosaurus: "Therizinosaurus" by Julian Johnson-Mortimer. Simplified, rigged and animated by Fiko Aditama.
+  https://sketchfab.com/3d-models/therizinosaurus-1fa8b9e2dd4b40c9b8ffcaead0bd8e66
+
+Cats and dogs (www/sprites): LuizMelo, Pet Cats Pack and Pet Dogs Pack, CC0.
+  https://luizmelo.itch.io/
+Sheep (www/sprites/sheep.png, black_sheep.png, pink_sheep.png): Andreea_mood, Farm Animals-Sheep, CC BY 4.0. Rearranged on one sheet; the wool is recoloured for the black and the pink sheep.
+  https://andreea-mood.itch.io/farm-animals-sheep
+
+Cat, dog and sheep sounds: recordings from OpenGameArt, CC0, collected by https://anvolworks.com/games
+
+Dinosaur sounds: recordings of living animals, slowed down, layered and levelled. From Freesound (CC0): T-Rex Calls (https://freesound.org/s/529462/) by CaveboyTup, Lions (https://freesound.org/s/69570/) by Bidone, Lions (https://freesound.org/s/69572/) by Bidone, Tiger (https://freesound.org/s/263115/) by lauramellis, Bear (https://freesound.org/s/763026/) by celldroid, Grizzly bear (https://freesound.org/s/519599/) by Nivatius, Alligator (https://freesound.org/s/527844/) by D.jones, Bull (https://freesound.org/s/827111/) by TheKingOfGeeks360, Cow (https://freesound.org/s/365134/) by gibarroule, Hippos (https://freesound.org/s/194871/) by toadie, Camel (https://freesound.org/s/437937/) by craigsmith, Elephants (https://freesound.org/s/437977/) by craigsmith, Elephant (https://freesound.org/s/819668/) by ikbenraar, Deer (https://freesound.org/s/653532/) by L.Finck, Deer (https://freesound.org/s/653533/) by L.Finck, Goose (https://freesound.org/s/581156/) by ChunaawChika09, Goose (https://freesound.org/s/740195/) by el_boss, Cranes (https://freesound.org/s/263615/) by EELLC, Sea lion (https://freesound.org/s/849186/) by Diim_1, Sea lion (https://freesound.org/s/499564/) by felix.blume, Sea lion (https://freesound.org/s/884928/) by _Evile, Pig (https://freesound.org/s/352698/) by Jofae, Hawk (https://freesound.org/s/582183/) by denalwa, Heavy footsteps (https://freesound.org/s/622737/) by RobHorror240, Eating (https://freesound.org/s/337731/) by mrmunk, Splash (https://freesound.org/s/442773/) by qubodup, Dive (https://freesound.org/s/529794/) by bruno.auzet, Wings (https://freesound.org/s/596541/) by tothrec2, Wings (https://freesound.org/s/362405/) by domBanks, Forest by day (https://freesound.org/s/653743/) by nonamethefish, Forest by night (https://freesound.org/s/502204/) by fenixevendir, Cicadas (https://freesound.org/s/422048/) by Nimlos, Stream (https://freesound.org/s/548373/) by Nox_Sound, Sea (https://freesound.org/s/829629/) by Nox_Sound, Jeep (https://freesound.org/s/840649/) by Mihacappy, Boat (https://freesound.org/s/454201/) by kyles. Alligator bellow, elk, whale and pelican recordings by the U.S. Fish & Wildlife Service (public domain). Smaller effects from game-sound-effects (https://www.npmjs.com/package/game-sound-effects) (CC0, by Kenney and OpenGameArt and Freesound authors).
+
+Programs: Electron (MIT), three.js (MIT, see www/lib/LICENSE), meshoptimizer decoder (MIT)
+
+The idea of a pet that follows the mouse comes from Neko, and from oneko.js by adryd (https://github.com/adryd325/oneko.js). No code or pictures of it are used.

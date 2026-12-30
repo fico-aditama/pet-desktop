@@ -1,0 +1,21 @@
+# Starts the program on a real Windows, lets a reminder grow into a giant and keeps the pictures.
+name: Windows
+on:
+  push:
+    branches: [main]
+    paths: [app/**, tests/windows.mjs, .github/workflows/windows.yml]
+  workflow_dispatch:
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+      - run: node tests/windows.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: pictures, path: tests/out }
